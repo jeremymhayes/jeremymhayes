@@ -54,14 +54,14 @@ Right now I've been spending a lot of time with **C# / .NET**, **WinUI 3**, **Ne
 ## Featured Projects
 
 ### [FileLocker](https://github.com/jeremymhayes/FileLocker)
-A Windows desktop app for encrypting, decrypting, validating, and managing local files.
+A local-first Windows desktop app for encrypting files, verifying integrity, reviewing metadata, and cleaning up sensitive local data.
 
-**Built with:** C#, .NET, WinUI 3, NSIS  
+**Built with:** C#, .NET, WinUI 3, WebView2, React/Vite, Inno Setup 
 **Highlights:**
-- Beginner, Intermediate, and Advanced experience modes
-- Drag and drop queue workflows with clearer statuses and item details
-- Safer file handling with validation, backups, verification, and cleanup controls
-- GitHub Releases update checks and installer based release flow
+- AES-256-GCM, ChaCha20-Poly1305 and AES-256-GCM-SIV file encryption with authenticated .locked payloads
+- Drag-and-drop workflows for encryption, decryption, hashing, metadata review, and secure delete
+- System Care tools for startup review, app cleanup, registry checks, drive maintenance, and free-space sanitizing
+- Explorer integration plus GitHub Releases update checks with SHA-256 verified installers
 
 [View repo](https://github.com/jeremymhayes/FileLocker) • [Latest release](https://github.com/jeremymhayes/FileLocker/releases/latest)
 
