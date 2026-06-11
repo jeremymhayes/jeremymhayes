@@ -57,6 +57,7 @@ Right now I've been spending a lot of time with **C# / .NET**, **WinUI 3**, **Ne
 A local-first Windows desktop app for encrypting files, verifying integrity, reviewing metadata, and cleaning up sensitive local data.
 
 **Built with:** C#, .NET, WinUI 3, WebView2, React/Vite, Inno Setup 
+
 **Highlights:**
 - AES-256-GCM, ChaCha20-Poly1305 and AES-256-GCM-SIV file encryption with authenticated .locked payloads
 - Drag-and-drop workflows for encryption, decryption, hashing, metadata review, and secure delete
