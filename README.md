@@ -68,6 +68,20 @@ A local-first Windows desktop app for encrypting files, verifying integrity, rev
 
 ---
 
+### [SentinelTools](https://github.com/jeremymhayes/SentinelTools)
+A Next.js security-tool suite for checking links, public GitHub repos, and local files with shared UI and scoring.
+
+**Built with:** TypeScript, Next.js, React, Tailwind CSS, Cloudflare Workers, OpenNext
+
+**Highlights:**
+- Built LinkSentinel, RepoSentinel, and FileSentinel in one npm-workspaces monorepo.
+- Added URL, repo, and local file checks with plain-English reports.
+- Shared a reusable design system and risk-scoring core across apps.
+
+[View Repo](https://github.com/jeremymhayes/SentinelTools) • [Live site](https://sentineltools.net)
+
+---
+
 ### [Personal Portfolio](https://jeremymhayes.com)
 My portfolio site where I share projects, case studies, and current work.
 
@@ -79,20 +93,6 @@ My portfolio site where I share projects, case studies, and current work.
 - Protected contact flow with Turnstile
 
 [Live site](https://jeremymhayes.com)
-
----
-
-### A.S.P.E.C.T Bot and Dashboard
-A Discord bot and dashboard system built for server tooling, automation, and persistent settings management.
-
-**Built with:** Python, `discord.py`, Cloudflare Workers, D1, OAuth  
-**Highlights:**
-- Slash commands, welcome automation, reaction roles, and utility systems
-- Dashboard sign-in with Discord OAuth
-- D1-backed settings and sync endpoints
-- API-based integrations for live use
-
-[Open dashboard](https://aspectbot.app)
 
 ---
 
